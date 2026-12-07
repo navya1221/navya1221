@@ -1,6 +1,6 @@
 # Hi, I'm Navya Arora
 
-Python developer interested in AI agents and machine learning for science.
+Python developer interested in AI agents and machine learning.
 
 - Contributor to [ML4SCI DeepLense AI Scientist](https://github.com/ML4SCI/DeepLense-AI-Scientist), an AI system that runs gravitational lensing experiments
 - Focus areas: AI agents (pydantic-ai, MCP), testing and Python tooling
