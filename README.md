@@ -1,9 +1,9 @@
 # Hi, I'm Navya Arora
 
-I'm learning Python and AI/ML through open source.
+Python developer interested in AI agents and machine learning for science.
 
-- Currently contributing to [ML4SCI DeepLense AI Scientist](https://github.com/ML4SCI/DeepLense-AI-Scientist), an AI system that runs gravitational lensing experiments
-- Learning: NumPy, pandas, PyTorch and pytest
+- Contributor to [ML4SCI DeepLense AI Scientist](https://github.com/ML4SCI/DeepLense-AI-Scientist), an AI system that runs gravitational lensing experiments
+- Focus areas: AI agents (pydantic-ai, MCP), testing and Python tooling
 
 ## Open source contributions
 
